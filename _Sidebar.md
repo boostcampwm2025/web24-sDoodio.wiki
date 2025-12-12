@@ -7,7 +7,7 @@
 <details>
   <summary>1주차</summary>
     <ul>
-      <li></li>
+      <li>[[2025‐12‐09 (화) 회의록: 아이디어 발산 및 구체화]]</li>
       <li></li>
       <li></li>
       <li></li>
