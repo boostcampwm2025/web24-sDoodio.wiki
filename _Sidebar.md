@@ -17,3 +17,14 @@
       <li></li>
     </ul>
 </details>
+<details>
+  <summary>2주차</summary>
+    <ul>
+      <li>[[2025‐12‐15 (월) 회의록: 기획 데모 피드백 논의]]</li>
+      <li>[[]]</li>
+      <li></li>
+      <li></li>
+      <li></li>
+    </ul>
+</details>
+
