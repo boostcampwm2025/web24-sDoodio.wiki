@@ -27,3 +27,11 @@
       <li><a href="https://github.com/boostcampwm2025/web24-sDoodio/wiki/2025%E2%80%9012%E2%80%9017-(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D:-%ED%98%91%EC%97%85-%EA%B7%9C%EC%B9%99-%ED%99%95%EC%A0%95-%EB%B0%8F-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EC%9E%91%EC%97%85-%EB%B6%84%EB%B0%B0">2025‐12‐17 (수) 회의록: 협업 규칙 확정 및 스프린트 작업 분배</a></li>
     </ul>
 </details>
+
+<details>
+  <summary>3주차</summary>
+    <ul>
+      <li>[[2026‐01‐05 (월) 회의록: 변경된 기획에 따른 UI UX 논의 1]]</li>
+      <li>[[2026‐01‐05 (월) 회의록: 변경된 기획에 따른 UI UX 논의 2]]</li>
+    </ul>
+</details>
