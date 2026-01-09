@@ -40,6 +40,7 @@
 
 ## 팀 회고
 <details>
+<summary>팀 회고</summary>
   <ul>
     <li>[[3주차 팀 회고]]</li>
   </ul>
