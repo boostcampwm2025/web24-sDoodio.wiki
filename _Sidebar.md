@@ -54,11 +54,17 @@
     </ul>
 </details>
 
-### ↩️ 회고
+### ↩️ 회고 및 데모 피드백
 <details>
 <summary>팀 회고</summary>
   <ul>
     <li>[[3주차 팀 회고]]</li>
     <li>[[4주차 팀 회고]]</li>
+  </ul>
+</details>
+<details>
+<summary>데모 피드백</summary>
+  <ul>
+    <li>[[4주차 데모 피드백]]</li>
   </ul>
 </details>
