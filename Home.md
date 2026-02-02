@@ -1,8 +1,8 @@
 # 🐣 뚜웰 (DooWell)
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/boostcampwm2025/web24-sDoodio/main/apps/frontend/public/dodo.png" alt="두두" width="200" />
   <h3>전부 채우지 않아도 괜찮아, 쌓이는 것만 기억해.</h3>
+  <img width="700" alt="배너" src="https://github.com/user-attachments/assets/365cae8f-35a8-4b00-8942-cb12a3c22a1a" />
 </div>
 
 ---
